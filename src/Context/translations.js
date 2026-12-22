@@ -40,7 +40,7 @@ const translations = {
         },
         {
           company: "Universidad Nacional de Colombia",
-          role: "Freelance Full Stack Developer",
+          role: "Junior Software Engineer",
           dates: "Nov. 2023 — Dec. 2024",
           description:
             "Developed full-stack applications and REST APIs with Java, Spring Boot, Node.js and Angular, designed microservice backends and assessed code quality with SonarQube.",
@@ -160,7 +160,7 @@ const translations = {
         },
         {
           company: "Universidad Nacional de Colombia",
-          role: "Desarrollador Full Stack Freelance",
+          role: "Ingeniero de Software Júnior",
           dates: "Nov. 2023 — Dic. 2024",
           description:
             "Desarrollé aplicaciones full stack y APIs REST con Java, Spring Boot, Node.js y Angular, diseñé backends con microservicios y analicé la calidad del código con SonarQube.",
