@@ -29,7 +29,7 @@ const translations = {
           role: "AI & Automation Engineer Intern",
           dates: "Jun. 2026 — Dec. 2026",
           description:
-            "Built AI and automation solutions. Automated project reviews in a process spanning 6 divisions, from about 20 minutes per project to near-instant. Built an organization-wide monitoring capacity dashboard and an AI system that analyzes capacity and sends bulk emails based on the results. Orchestrated Power Automate workflows, built AI agents and integrated Amazon Bedrock.",
+            "Built AI and automation solutions. Automated project and portfolio review and monitoring in a process spanning 6 divisions, from about 20 minutes per project to near-instant. Automated individual and team capacity reviews with AI (planned vs. actuals) with bulk emails based on the results, and built an organization-wide capacity dashboard. Orchestrated Power Automate workflows, built AI agents and integrated Amazon Bedrock.",
         },
         {
           company: "Seguros Bolívar",
@@ -149,7 +149,7 @@ const translations = {
           role: "Practicante en IA y Automatización",
           dates: "Jun. 2026 — Dic. 2026",
           description:
-            "Desarrollé soluciones de IA y automatización. Automaticé la revisión de proyectos en un proceso de 6 divisiones, de unos 20 minutos por proyecto a casi instantáneo. Realicé un tablero de análisis de capacidad de monitoreo de toda la organización y un sistema que analiza la capacidad con IA y envía correos masivos según el resultado. Orquesté flujos con Power Automate, construí agentes de IA e integré Amazon Bedrock.",
+            "Desarrollé soluciones de IA y automatización. Automaticé la revisión y el monitoreo de proyectos y portafolio en un proceso de 6 divisiones, de unos 20 minutos por proyecto a casi instantáneo. Automaticé con IA la revisión de capacidad individual y grupal (planeado vs. actuals), con correos masivos según el resultado, y realicé un tablero de capacidad de toda la organización. Orquesté flujos con Power Automate, construí agentes de IA e integré Amazon Bedrock.",
         },
         {
           company: "Seguros Bolívar",
