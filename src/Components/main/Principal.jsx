@@ -17,14 +17,22 @@ const educationImages = [unal, sena]
 
 const projectsMeta = [
   {
+    link: "https://e-comerce-un.vercel.app/",
+    image: carrito2,
+    icons: ["simple-icons:react", "fa6-brands:node", "simple-icons:express", "simple-icons:terraform"],
+  },
+  {
+    link: "https://ideaflow-frontend.vercel.app/",
+    icons: ["simple-icons:react", "simple-icons:typescript", "fa6-brands:node", "simple-icons:supabase"],
+  },
+  {
+    link: "https://github.com/breinerLopez10/Ai-Architecture-Patterns",
+    icons: ["simple-icons:python", "simple-icons:langchain"],
+  },
+  {
     link: "https://unevento.vercel.app/home",
     image: logoun,
     icons: ["teenyicons:angular-outline", "simple-icons:springboot", "simple-icons:mysql"],
-  },
-  {
-    link: "https://e-comerce-un.vercel.app/",
-    image: carrito2,
-    icons: ["simple-icons:react", "fa6-brands:node", "simple-icons:express", "simple-icons:mysql"],
   },
 ]
 
@@ -38,6 +46,7 @@ const skillGroups = [
       { icon: "fab fa-css3-alt", label: "Css" },
       { icon: "fab fa-sass", label: "Sass" },
       { icon: "fab fa-js", label: "Javascript" },
+      { iconify: "simple-icons:typescript", label: "TypeScript" },
       { icon: "fab fa-react", label: "React" },
       { icon: "fab fa-angular", label: "Angular" },
       { icon: "fab fa-bootstrap", label: "Bootstrap" },
@@ -48,7 +57,9 @@ const skillGroups = [
     catIcon: "ph:database-bold",
     accent: "var(--accent)",
     items: [
+      { iconify: "simple-icons:openjdk", label: "Java" },
       { icon: "fab fa-node", label: "Node.js" },
+      { iconify: "simple-icons:express", label: "Express" },
       { iconify: "simple-icons:spring", label: "Spring-boot" },
     ],
   },
@@ -90,6 +101,8 @@ const skillGroups = [
       { icon: "fab fa-github", label: "Github" },
       { icon: "fab fa-aws", label: "Aws" },
       { icon: "fa-brands fa-google", label: "Gcp" },
+      { iconify: "simple-icons:docker", label: "Docker" },
+      { iconify: "simple-icons:terraform", label: "Terraform" },
     ],
   },
 ]
@@ -241,7 +254,7 @@ export const Principal = () => {
                 <div className='container-unevento'>
                   <div className='container-title-project'>
                     <div>
-                      <img className='img-gallery1' alt={item.name} src={meta.image} />
+                      {meta.image && <img className='img-gallery1' alt={item.name} src={meta.image} />}
                     </div>
                     <div>
                       <h2 className='tittle-unevento'>{item.name}</h2>
