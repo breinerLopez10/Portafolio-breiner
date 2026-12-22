@@ -27,23 +27,23 @@ const translations = {
         {
           company: "Abbott",
           role: "AI & Automation Engineer Intern",
-          dates: "Jul. 2026 — Dec. 2026",
+          dates: "Jun. 2026 — Dec. 2026",
           description:
-            "AI & Automation Engineer Intern designing and deploying intelligent solutions with Microsoft Copilot and Power Automate. Built automated workflows, conversational AI agents, and LLM-based proofs of concept to cut manual work and improve operational efficiency across cross-functional teams.",
+            "Built AI and automation solutions. Automated project reviews in a process spanning 6 divisions, from about 20 minutes per project to near-instant. Orchestrated Power Automate workflows, built AI agents and integrated Amazon Bedrock.",
         },
         {
           company: "Seguros Bolívar",
-          role: "Professional Internship",
+          role: "Full Stack & AI Developer Intern",
           dates: "Jul. 2025 — Jan. 2026",
           description:
-            "I design and develop scalable software solutions, automate workflows using n8n, and build data-driven dashboards with Power BI, Looker Studio, and Google Apps Script to support business decision-making.",
+            "Developed web applications and Apps Script solutions, automated workflows with n8n, configured AI agents and built Looker Studio dashboards to support business decisions.",
         },
         {
           company: "Universidad Nacional de Colombia",
           role: "Freelance Full Stack Developer",
-          dates: "Nov. 2024 — May 2025",
+          dates: "Nov. 2023 — Dec. 2024",
           description:
-            "Freelance developer, with a focus on software development, graph theory, and data structures. Actively participating in web application development projects.",
+            "Developed full-stack applications and REST APIs with Java, Spring Boot, Node.js and Angular, designed microservice backends and assessed code quality with SonarQube.",
         },
       ],
     },
@@ -53,9 +53,9 @@ const translations = {
         {
           school: "Universidad Nacional de Colombia",
           degree: "Systems and Computing Engineering",
-          dates: "Jan. 2021 — Dec. 2026",
+          dates: "2021 — Nov. 2026",
           description:
-            "Currently studying Systems Engineering, with a focus on software development, graph theory, and data structures. Actively participating in web application development projects.",
+            "Graduated in November 2026. Focus on software development, algorithms, data structures and graph theory.",
         },
         {
           school: "Servicio Nacional de Aprendizaje",
@@ -70,14 +70,24 @@ const translations = {
       title: "Projects",
       items: [
         {
-          name: "UNEvento",
+          name: "E-commerce",
           description:
-            "Web platform that centralizes and facilitates the organization and dissemination of academic and cultural events at the National University of Colombia, Bogotá headquarters.",
+            "Full-stack online store built on my own with React, Node.js and Express, Mercado Pago payments, a Gemini chatbot and AWS infrastructure defined with Terraform.",
         },
         {
-          name: "Ecommerce",
+          name: "IdeaFlow",
           description:
-            "Web platform that allows buyers and sellers to market their products and centralizes lower cost items for low-income people.",
+            "Idea management platform with generative AI, built with React, TypeScript, Node.js, Supabase and Gemini.",
+        },
+        {
+          name: "Agent Architecture Patterns",
+          description:
+            "11 runnable AI agent patterns with LangGraph: routing, orchestrator-workers, evaluator-optimizer, multi-agent and more.",
+        },
+        {
+          name: "UNEvento",
+          description:
+            "Web platform that centralizes academic and cultural events at the National University of Colombia, Bogotá campus.",
         },
       ],
     },
@@ -137,23 +147,23 @@ const translations = {
         {
           company: "Abbott",
           role: "Practicante en IA y Automatización",
-          dates: "Jul. 2026 — Dic. 2026",
+          dates: "Jun. 2026 — Dic. 2026",
           description:
-            "Practicante en Ingeniería de IA y Automatización, diseñando e implementando soluciones inteligentes con Microsoft Copilot y Power Automate. Desarrollé flujos automatizados, agentes de IA conversacionales y pruebas de concepto con modelos de lenguaje para reducir tareas manuales y mejorar la eficiencia operativa junto a equipos multidisciplinarios.",
+            "Desarrollé soluciones de IA y automatización. Automaticé la revisión de proyectos en un proceso de 6 divisiones, de unos 20 minutos por proyecto a casi instantáneo. Orquesté flujos con Power Automate, construí agentes de IA e integré Amazon Bedrock.",
         },
         {
           company: "Seguros Bolívar",
-          role: "Práctica Profesional",
+          role: "Practicante Desarrollador Full Stack e IA",
           dates: "Jul. 2025 — Ene. 2026",
           description:
-            "Diseño y desarrollo soluciones de software escalables, automatizo flujos de trabajo con n8n y construyo dashboards basados en datos con Power BI, Looker Studio y Google Apps Script para apoyar la toma de decisiones del negocio.",
+            "Desarrollé aplicaciones web y soluciones en Apps Script, automaticé flujos con n8n, configuré agentes de IA y construí tableros en Looker Studio para apoyar decisiones del negocio.",
         },
         {
           company: "Universidad Nacional de Colombia",
           role: "Desarrollador Full Stack Freelance",
-          dates: "Nov. 2024 — May. 2025",
+          dates: "Nov. 2023 — Dic. 2024",
           description:
-            "Desarrollador freelance, enfocado en desarrollo de software, teoría de grafos y estructuras de datos. Participación activa en proyectos de desarrollo de aplicaciones web.",
+            "Desarrollé aplicaciones full stack y APIs REST con Java, Spring Boot, Node.js y Angular, diseñé backends con microservicios y analicé la calidad del código con SonarQube.",
         },
       ],
     },
@@ -163,9 +173,9 @@ const translations = {
         {
           school: "Universidad Nacional de Colombia",
           degree: "Ingeniería de Sistemas y Computación",
-          dates: "Ene. 2021 — Dic. 2026",
+          dates: "2021 — Nov. 2026",
           description:
-            "Actualmente estudiando Ingeniería de Sistemas, con enfoque en desarrollo de software, teoría de grafos y estructuras de datos. Participación activa en proyectos de desarrollo de aplicaciones web.",
+            "Graduado en noviembre de 2026. Enfoque en desarrollo de software, algoritmos, estructuras de datos y teoría de grafos.",
         },
         {
           school: "Servicio Nacional de Aprendizaje",
@@ -180,14 +190,24 @@ const translations = {
       title: "Proyectos",
       items: [
         {
-          name: "UNEvento",
+          name: "E-commerce",
           description:
-            "Plataforma web que centraliza y facilita la organización y difusión de eventos académicos y culturales en la Universidad Nacional de Colombia, sede Bogotá.",
+            "Tienda en línea full stack desarrollada por mi cuenta con React, Node.js y Express, pagos con Mercado Pago, chatbot con Gemini e infraestructura en AWS con Terraform.",
         },
         {
-          name: "Ecommerce",
+          name: "IdeaFlow",
           description:
-            "Plataforma web que permite a compradores y vendedores comercializar sus productos y centraliza artículos de menor costo para personas de bajos ingresos.",
+            "Plataforma de gestión de ideas con IA generativa, hecha con React, TypeScript, Node.js, Supabase y Gemini.",
+        },
+        {
+          name: "Patrones de arquitectura de agentes",
+          description:
+            "11 patrones de agentes de IA ejecutables con LangGraph: routing, orquestador-trabajadores, evaluador-optimizador, multiagente y más.",
+        },
+        {
+          name: "UNEvento",
+          description:
+            "Plataforma web que centraliza eventos académicos y culturales de la Universidad Nacional de Colombia, sede Bogotá.",
         },
       ],
     },
